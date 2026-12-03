@@ -1,0 +1,10 @@
+
+> pokedex@1.0.0 dev
+> npx tsc && node dist/main.js
+
+> https://pokeapi.co/api/v2/pokemon/squirtle
+6
+2
+Throwing a Pokeball at squirtle...
+squirtle escaped!
+> Closing the Pokedex... Goodbye!

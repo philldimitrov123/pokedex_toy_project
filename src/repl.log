@@ -1,0 +1,17 @@
+
+> pokedex@1.0.0 dev
+> npx tsc && node dist/main.js
+
+> Exploring pastoria-city-area...
+Found Pokemon: 
+- tentacool
+- tentacruel
+- magikarp
+- gyarados
+- remoraid
+- octillery
+- wingull
+- pelipper
+- shellos
+- gastrodon
+> Closing the Pokedex... Goodbye!
